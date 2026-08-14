@@ -1,12 +1,6 @@
 ---
 name: kimi-design-spec
-description: Kimi（月之暗面 Moonshot AI）产品设计规范。涵盖色彩系统、字体排印、间距、圆角、阴影、动效及核心组件样式。适用于需要遵循 Kimi 视觉风格进行 UI 设计或前端开发的场景。
-triggers:
-  - Kimi 设计规范
-  - Kimi design system
-  - 月之暗面 设计
-  - Kimi UI 规范
-  - Kimi 风格
+description: Apply Kimi（月之暗面 Moonshot AI）产品设计规范 when designing or implementing Kimi-style UI. Covers color, typography, spacing, radii, shadows, motion, and core components. Use for Kimi design system, Kimi UI 规范, 月之暗面设计, or Kimi 风格 requests.
 ---
 
 # Kimi 设计规范 (Design Specification)
