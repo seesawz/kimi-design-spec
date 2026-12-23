@@ -1,3 +1,5 @@
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 # Kimi Design Spec
 
 Kimi（月之暗面 Moonshot AI）产品设计规范技能，覆盖色彩、字体排印、间距、圆角、阴影、动效和核心组件样式。
